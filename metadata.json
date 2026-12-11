@@ -1,0 +1,6 @@
+{
+  "name": "AI 研发技术答辩演示",
+  "description": "基于 OpenSpec 流程与真实业务交付案例的技术答辩交互式演示文稿，涵盖流程规范、日期静默写脏数据样本及三项核心业务实战。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
